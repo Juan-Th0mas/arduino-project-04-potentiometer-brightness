@@ -54,3 +54,6 @@ This allows smooth, real-time brightness adjustment based on the potentiometerâ€
 ## Project Status
 Completed.  
 Moving on to Project 05.
+
+Updated documentation.
+
